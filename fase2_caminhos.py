@@ -7,7 +7,7 @@ from mapa import mapa_romenia, heuristica_bucareste
 # PASSO 1 e 2 - Custo de uma estrada
 def custo_da_estrada(origem, destino):
     """Retorna a distancia entre duas cidades."""
-    for vizinho, custo in mapa_romenia[origem]:
+    for vizinho, custo in mapa_romenia[origem].items():
         if vizinho == destino:
             return custo
     return None
