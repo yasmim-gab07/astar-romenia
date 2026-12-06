@@ -38,6 +38,12 @@ O resultado corresponde ao esperado no material de referência.
 
 ## Arquivos do projeto
 
-| Arquivo | Descrição |
+| **Arquivo** | **Descrição** |
 |---|---|
-| `mapa.py` | Dados do mapa e heurísticas
+| `mapa.py` | Dados do mapa e heurísticas |
+| `fase1_explorar.py` | Exploração do mapa da Romênia |
+| `fase2_caminhos.py` | Cálculo dos custos e valores g, h e f |
+| `fase3_fronteira.py` | Criação e organização da fronteira |
+| `fase4_expandir.py` | Expansão dos nós |
+| `fase5_busca.py` | Implementação da busca A* e desafios |
+| `a_estrela.py` | Programa completo da busca A* e desafios da fase 6 |
